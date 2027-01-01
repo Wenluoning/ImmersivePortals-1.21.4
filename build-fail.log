@@ -1,0 +1,1839 @@
+Downloading https://services.gradle.org/distributions/gradle-8.14.5-bin.zip
+.............10%.............20%.............30%.............40%.............50%.............60%..............70%.............80%.............90%.............100%
+
+Welcome to Gradle 8.14.5!
+
+Here are the highlights of this release:
+ - Java 24 support
+ - GraalVM Native Image toolchain selection
+ - Enhancements to test reporting
+ - Build Authoring improvements
+
+For more details see https://docs.gradle.org/8.14.5/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.5/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.10.5
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Using of the official minecraft mappings is at your own risk!
+Please make sure to read and understand the following license:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# (c) 2020 Microsoft Corporation. These mappings are provided "as-is" and you bear the risk of using them. You may copy and use the mappings for development purposes, but you may not redistribute the mappings complete and unmodified. Microsoft makes no warranties, express or implied, with respect to the mappings provided here.  Use and modification of this document or the source code (in any form) of Minecraft: Java Edition is governed by the Minecraft End User License Agreement available at https://account.mojang.com/documents/minecraft_eula.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+:remapping 49 mods from modImplementation (java-api)
+:remapping 3 mods from modApi (java-api)
+:remapping 3 mods from modCompileOnly (java-api)
+
+Cannot remap lambda$addMainPass$2 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$addMainPass$2 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$addMainPass$2 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$addMainPass$2 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$addCloudsPass$6 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$init$2 because it does not exists in any of the targets [net/minecraft/class_429]
+Cannot remap push because it does not exists in any of the targets [net/minecraft/class_287]
+Cannot remap lambda$addSkyPass$12 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap renderOffsetShadow because it does not exists in any of the targets [net/minecraft/class_898]
+Cannot remap getRenderLayers because it does not exists in any of the targets [net/minecraft/class_4696]
+Cannot remap lambda$tick$3 because it does not exists in any of the targets [net/minecraft/class_4897]
+Cannot remap lambda$addSkyPass$12 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$addSkyPass$12 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$addCloudsPass$6 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$addCloudsPass$6 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap sodium$setActive because it does not exists in any of the targets [net/minecraft/class_7764]
+Cannot remap lambda$addWeatherPass$7 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$addWeatherPass$7 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$addWeatherPass$7 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$addMainPass$2 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$addMainPass$2 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$addMainPass$2 because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$static$26 because it does not exists in any of the targets [net/minecraft/class_1921]
+Cannot remap lambda$createWeather$35 because it does not exists in any of the targets [net/minecraft/class_1921]
+Cannot remap lambda$reload$2 because it does not exists in any of the targets [net/minecraft/class_1060]
+Cannot remap iterateVisibleBlockEntities because it does not exists in any of the targets [net/minecraft/class_761]
+Cannot remap lambda$addSkyPass$12 because it does not exists in any of the targets [net/minecraft/class_761]
+
+> Task :compileJava
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:22: error: cannot find symbol
+import net.minecraft.world.InteractionResultHolder;
+                          ^
+  symbol:   class InteractionResultHolder
+  location: package net.minecraft.world
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:182: error: cannot find symbol
+    public InteractionResultHolder<ItemStack> use(Level world, Player player, InteractionHand hand) {
+           ^
+  symbol:   class InteractionResultHolder
+  location: class PortalWandItem
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/CommandStickItem.java:21: error: cannot find symbol
+import net.minecraft.world.InteractionResultHolder;
+                          ^
+  symbol:   class InteractionResultHolder
+  location: package net.minecraft.world
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/CommandStickItem.java:110: error: cannot find symbol
+    public InteractionResultHolder<ItemStack> use(Level world, Player player, InteractionHand hand) {
+           ^
+  symbol:   class InteractionResultHolder
+  location: class CommandStickItem
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/DelegatedChunkGenerator.java:58: error: cannot find symbol
+    public void applyCarvers(WorldGenRegion worldGenRegion, long l, RandomState randomState, BiomeManager biomeManager, StructureManager structureManager, ChunkAccess chunkAccess, GenerationStep.Carving carving) {
+                                                                                                                                                                                                  ^
+  symbol:   class Carving
+  location: class GenerationStep
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/PeripheralModMain.java:7: error: package net.fabricmc.fabric.api.object.builder.v1.block does not exist
+import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
+                                                      ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/render/PortalEntityRenderer.java:19: error: wrong number of type arguments; required 2
+public class PortalEntityRenderer extends EntityRenderer<Portal> {
+                                                        ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/render/ViewAreaRenderer.java:11: error: cannot find symbol
+import net.minecraft.client.renderer.ShaderInstance;
+                                    ^
+  symbol:   class ShaderInstance
+  location: package net.minecraft.client.renderer
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/render/LoadingIndicatorRenderer.java:10: error: wrong number of type arguments; required 2
+public class LoadingIndicatorRenderer extends EntityRenderer<LoadingIndicatorEntity> {
+                                                            ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/platform_specific/mixin/common/MixinServerPlayerEntity_MA.java:6: error: cannot find symbol
+import net.minecraft.world.level.portal.DimensionTransition;
+                                       ^
+  symbol:   class DimensionTransition
+  location: package net.minecraft.world.level.portal
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/platform_specific/mixin/common/MixinServerPlayerEntity_MA.java:21: error: cannot find symbol
+        DimensionTransition dimensionTransition, CallbackInfoReturnable<Entity> cir
+        ^
+  symbol:   class DimensionTransition
+  location: class MixinServerPlayerEntity_MA
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/position_sync/MixinServerGamePacketListenerImpl.java:13: error: cannot find symbol
+import net.minecraft.world.entity.RelativeMovement;
+                                 ^
+  symbol:   class RelativeMovement
+  location: package net.minecraft.world.entity
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/position_sync/MixinServerGamePacketListenerImpl.java:183: error: cannot find symbol
+        Set<RelativeMovement> relativeAttrs
+            ^
+  symbol:   class RelativeMovement
+  location: class MixinServerGamePacketListenerImpl
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEDistanceManager.java:4: error: cannot find symbol
+import net.minecraft.server.level.ChunkTaskPriorityQueueSorter;
+                                 ^
+  symbol:   class ChunkTaskPriorityQueueSorter
+  location: package net.minecraft.server.level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEDistanceManager.java:22: error: cannot find symbol
+    ChunkTaskPriorityQueueSorter ip_getTicketThrottler();
+    ^
+  symbol:   class ChunkTaskPriorityQueueSorter
+  location: interface IEDistanceManager
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:3: error: cannot find symbol
+import net.minecraft.server.level.ChunkTaskPriorityQueueSorter;
+                                 ^
+  symbol:   class ChunkTaskPriorityQueueSorter
+  location: package net.minecraft.server.level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:4: error: cannot find symbol
+import net.minecraft.util.thread.ProcessorMailbox;
+                                ^
+  symbol:   class ProcessorMailbox
+  location: package net.minecraft.util.thread
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:12: error: cannot find symbol
+    ProcessorMailbox<StrictQueue.IntRunnable> ip_getMailBox();
+    ^
+  symbol:   class ProcessorMailbox
+  location: interface IEChunkTaskPriorityQueueSorter
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:12: error: cannot find symbol
+    ProcessorMailbox<StrictQueue.IntRunnable> ip_getMailBox();
+                                ^
+  symbol:   class IntRunnable
+  location: interface StrictQueue
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:9: error: cannot find symbol
+@Mixin(ChunkTaskPriorityQueueSorter.class)
+       ^
+  symbol: class ChunkTaskPriorityQueueSorter
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/MiscNetworking.java:55: error: cannot find symbol
+            Registry<DimensionType> dimensionTypes = registryManager.registryOrThrow(Registries.DIMENSION_TYPE);
+                                                                    ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<DimensionType>>)
+  location: variable registryManager of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/CustomTextOverlay.java:110: error: cannot find symbol
+        minecraft.getProfiler().push("imm_ptl_custom_overlay");
+                 ^
+  symbol:   method getProfiler()
+  location: variable minecraft of type Minecraft
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/CustomTextOverlay.java:131: error: cannot find symbol
+        minecraft.getProfiler().pop();
+                 ^
+  symbol:   method getProfiler()
+  location: variable minecraft of type Minecraft
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/Helper.java:222: error: cannot find symbol
+        ).getNormal();
+         ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/Helper.java:409: error: cannot find symbol
+        Vec3 shrinkVec = Vec3.atLowerCornerOf(direction.getNormal()).scale(size);
+                                                       ^
+  symbol:   method getNormal()
+  location: variable direction of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntBox.java:57: error: cannot find symbol
+                ).getNormal(),
+                 ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntBox.java:67: error: cannot find symbol
+                h.offset(Helper.scale(direction.getNormal(), n))
+                                               ^
+  symbol:   method getNormal()
+  location: variable direction of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntBox.java:72: error: cannot find symbol
+                l.offset(Helper.scale(direction.getNormal(), n)),
+                                               ^
+  symbol:   method getNormal()
+  location: variable direction of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:67: error: cannot find symbol
+            this.transformedX.getNormal(),
+                             ^
+  symbol:   method getNormal()
+  location: variable transformedX of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:68: error: cannot find symbol
+            this.transformedY.getNormal(),
+                             ^
+  symbol:   method getNormal()
+  location: variable transformedY of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:69: error: cannot find symbol
+            this.transformedZ.getNormal()
+                             ^
+  symbol:   method getNormal()
+  location: variable transformedZ of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:79: error: cannot find symbol
+        BlockPos transformedVec = transform(direction.getNormal());
+                                                     ^
+  symbol:   method getNormal()
+  location: variable direction of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:80: error: cannot find symbol
+        return Direction.fromDelta(
+                        ^
+  symbol:   method fromDelta(int,int,int)
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:90: error: cannot find symbol
+        Direction result = Direction.fromDelta(
+                                    ^
+  symbol:   method fromDelta(int,int,int)
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:35: error: cannot find symbol
+        x = d1.getNormal();
+              ^
+  symbol:   method getNormal()
+  location: variable d1 of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:36: error: cannot find symbol
+        y = d2.getNormal();
+              ^
+  symbol:   method getNormal()
+  location: variable d2 of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:37: error: cannot find symbol
+        z = d3.getNormal();
+              ^
+  symbol:   method getNormal()
+  location: variable d3 of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:57: error: cannot find symbol
+        BlockPos vec = transform(direction.getNormal());
+                                          ^
+  symbol:   method getNormal()
+  location: variable direction of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:58: error: cannot find symbol
+        return Direction.fromDelta(vec.getX(), vec.getY(), vec.getZ());
+                        ^
+  symbol:   method fromDelta(int,int,int)
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/dim_stack/DimListWidget.java:80: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/dim_stack/DimEntryWidget.java:122: error: no suitable method found for blit(@org.jetbrains.annotations.Nullable ResourceLocation,int,int,float,float,int,int,int,int)
+            guiGraphics.blit(
+                       ^
+    method GuiGraphics.blit(Function<ResourceLocation,RenderType>,ResourceLocation,int,int,float,float,int,int,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method GuiGraphics.blit(Function<ResourceLocation,RenderType>,ResourceLocation,int,int,float,float,int,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method GuiGraphics.blit(Function<ResourceLocation,RenderType>,ResourceLocation,int,int,float,float,int,int,int,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method GuiGraphics.blit(Function<ResourceLocation,RenderType>,ResourceLocation,int,int,float,float,int,int,int,int,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:83: error: Portal is not abstract and does not override abstract method hurtServer(ServerLevel,DamageSource,float) in Entity
+public class Portal extends Entity implements
+       ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:107: error: method build in class FabricEntityTypeBuilder<T> cannot be applied to given types;
+            .build();
+            ^
+  required: ResourceKey<EntityType<?>>
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+  where T is a type-variable:
+    T extends Entity declared in class FabricEntityTypeBuilder
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:961: error: makeBoundingBox() in Portal cannot override makeBoundingBox() in Entity
+    protected @NotNull AABB makeBoundingBox() {
+                            ^
+  overridden method is final
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:1057: error: no suitable method found for getNearest(double,double,double)
+        return Direction.getNearest(
+                        ^
+    method Direction.getNearest(int,int,int,Direction) is not applicable
+      (actual and formal argument lists differ in length)
+    method Direction.getNearest(Vec3i,Direction) is not applicable
+      (actual and formal argument lists differ in length)
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:1656: error: cannot find symbol
+        Vec3 oldGravityVec = Vec3.atLowerCornerOf(oldGravityDir.getNormal());
+                                                               ^
+  symbol:   method getNormal()
+  location: variable oldGravityDir of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:1660: error: no suitable method found for getNearest(double,double,double)
+        return Direction.getNearest(
+                        ^
+    method Direction.getNearest(int,int,int,Direction) is not applicable
+      (actual and formal argument lists differ in length)
+    method Direction.getNearest(Vec3i,Direction) is not applicable
+      (actual and formal argument lists differ in length)
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/PortalRenderInfo.java:213: error: cannot find symbol
+        ProfilerFiller profiler = Minecraft.getInstance().getProfiler();
+                                                         ^
+  symbol:   method getProfiler()
+  location: class Minecraft
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/dim_stack/DimStackManagement.java:146: error: cannot find symbol
+                    for (int y = chunk.getMinBuildHeight(); y < chunk.getMaxBuildHeight(); y++) {
+                                      ^
+  symbol:   method getMinBuildHeight()
+  location: variable chunk of type ChunkAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/dim_stack/DimStackManagement.java:146: error: cannot find symbol
+                    for (int y = chunk.getMinBuildHeight(); y < chunk.getMaxBuildHeight(); y++) {
+                                                                     ^
+  symbol:   method getMaxBuildHeight()
+  location: variable chunk of type ChunkAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:191: error: cannot find symbol
+                    return new InteractionResultHolder<>(InteractionResult.SUCCESS, itemStack);
+                               ^
+  symbol:   class InteractionResultHolder
+  location: class PortalWandItem
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:252: error: cannot find symbol
+        player.sendSystemMessage(Component.translatable("imm_ptl.wand.settings_1"));
+              ^
+  symbol:   method sendSystemMessage(MutableComponent)
+  location: variable player of type Player
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:253: error: cannot find symbol
+        player.sendSystemMessage(Component.translatable("imm_ptl.wand.settings_alignment"));
+              ^
+  symbol:   method sendSystemMessage(MutableComponent)
+  location: variable player of type Player
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:271: error: cannot find symbol
+        player.sendSystemMessage(
+              ^
+  symbol:   method sendSystemMessage(MutableComponent)
+  location: variable player of type Player
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:275: error: cannot find symbol
+        player.sendSystemMessage(Component.translatable(
+              ^
+  symbol:   method sendSystemMessage(MutableComponent)
+  location: variable player of type Player
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandInteraction.java:239: error: no suitable method found for create(ServerLevel)
+        Portal portal = Portal.ENTITY_TYPE.create(McHelper.getServerWorld(firstSideDimension));
+                                          ^
+    method EntityType.create(ServerLevel,Consumer<Portal>,BlockPos,EntitySpawnReason,boolean,boolean) is not applicable
+      (actual and formal argument lists differ in length)
+    method EntityType.create(Level,EntitySpawnReason) is not applicable
+      (actual and formal argument lists differ in length)
+    method EntityType.create(CompoundTag,Level,EntitySpawnReason) is not applicable
+      (actual and formal argument lists differ in length)
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandInteraction.java:819: error: no suitable method found for create(Level)
+        Portal portal = Portal.ENTITY_TYPE.create(player.level());
+                                          ^
+    method EntityType.create(ServerLevel,Consumer<Portal>,BlockPos,EntitySpawnReason,boolean,boolean) is not applicable
+      (actual and formal argument lists differ in length)
+    method EntityType.create(Level,EntitySpawnReason) is not applicable
+      (actual and formal argument lists differ in length)
+    method EntityType.create(CompoundTag,Level,EntitySpawnReason) is not applicable
+      (actual and formal argument lists differ in length)
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/CommandStickItem.java:128: error: cannot find symbol
+            CommandSourceStack commandSource = player.createCommandSourceStack().withPermission(2);
+                                                     ^
+  symbol:   method createCommandSourceStack()
+  location: variable player of type Player
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/CommandStickItem.java:183: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:194: error: cannot find symbol
+            rm.registryOrThrow(Registries.BIOME).asLookup(),
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<Biome>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:195: error: cannot find symbol
+            rm.registryOrThrow(Registries.DENSITY_FUNCTION).asLookup(),
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<DensityFunction>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:196: error: cannot find symbol
+            rm.registryOrThrow(Registries.NOISE).asLookup(),
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<NoiseParameters>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:197: error: cannot find symbol
+            rm.registryOrThrow(Registries.NOISE_SETTINGS).asLookup(),
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<NoiseGeneratorSettings>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:198: error: cannot find symbol
+            rm.registryOrThrow(Registries.MULTI_NOISE_BIOME_SOURCE_PARAMETER_LIST).asLookup(),
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<MultiNoiseBiomeSourceParameterList>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:205: error: cannot find symbol
+            rm.registryOrThrow(Registries.BIOME).asLookup(),
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<Biome>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:206: error: cannot find symbol
+            rm.registryOrThrow(Registries.NOISE_SETTINGS).asLookup()
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<NoiseGeneratorSettings>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:211: error: cannot find symbol
+        Registry<Biome> biomeRegistry = rm.registryOrThrow(Registries.BIOME);
+                                          ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<Biome>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:213: error: cannot find symbol
+        Holder.Reference<Biome> plainsHolder = biomeRegistry.getHolderOrThrow(Biomes.PLAINS);
+                                                            ^
+  symbol:   method getHolderOrThrow(ResourceKey<Biome>)
+  location: variable biomeRegistry of type Registry<Biome>
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/DelegatedChunkGenerator.java:57: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/DelegatedChunkGenerator.java:117: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/DelegatedChunkGenerator.java:119: error: method createStructures in class ChunkGenerator cannot be applied to given types;
+        super.createStructures(registryAccess, chunkGeneratorStructureState, structureManager, chunkAccess, structureTemplateManager);
+             ^
+  required: RegistryAccess,ChunkGeneratorStructureState,StructureManager,ChunkAccess,StructureTemplateManager,ResourceKey<Level>
+  found:    RegistryAccess,ChunkGeneratorStructureState,StructureManager,ChunkAccess,StructureTemplateManager
+  reason: actual and formal argument lists differ in length
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/ErrorTerrainGenerator.java:36: error: ErrorTerrainGenerator is not abstract and does not override abstract method applyCarvers(WorldGenRegion,long,RandomState,BiomeManager,StructureManager,ChunkAccess) in ChunkGenerator
+public class ErrorTerrainGenerator extends DelegatedChunkGenerator {
+       ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/PeripheralModMain.java:35: error: cannot find symbol
+        new Block(FabricBlockSettings.of().noOcclusion().isRedstoneConductor((a, b, c) -> false));
+                  ^
+  symbol:   variable FabricBlockSettings
+  location: class PeripheralModMain
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/PortalHelperItem.java:28: error: cannot find symbol
+                    context.getPlayer().sendSystemMessage(
+                                       ^
+  symbol:   method sendSystemMessage(MutableComponent)
+  location: class Player
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:133: error: cannot find symbol
+                blockPos.offset(directions[0].getNormal()),
+                                             ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:134: error: cannot find symbol
+                blockPos.offset(directions[1].getNormal()),
+                                             ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:135: error: cannot find symbol
+                blockPos.offset(directions[2].getNormal()),
+                                             ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:136: error: cannot find symbol
+                blockPos.offset(directions[3].getNormal())
+                                             ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:140: error: incompatible types: inference variable T has incompatible bounds
+        ).collect(Collectors.toSet());
+                 ^
+    equality constraints: BlockPos
+    lower bounds: Object
+  where T is a type-variable:
+    T extends Object declared in method <T>toSet()
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:143: error: cannot find symbol
+            new BlockPos(directions[0].getNormal()).offset(directions[1].getNormal()),
+                                      ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:143: error: cannot find symbol
+            new BlockPos(directions[0].getNormal()).offset(directions[1].getNormal()),
+                                                                        ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:144: error: cannot find symbol
+            new BlockPos(directions[1].getNormal()).offset(directions[2].getNormal()),
+                                      ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:144: error: cannot find symbol
+            new BlockPos(directions[1].getNormal()).offset(directions[2].getNormal()),
+                                                                        ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:145: error: cannot find symbol
+            new BlockPos(directions[2].getNormal()).offset(directions[3].getNormal()),
+                                      ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:145: error: cannot find symbol
+            new BlockPos(directions[2].getNormal()).offset(directions[3].getNormal()),
+                                                                        ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:146: error: cannot find symbol
+            new BlockPos(directions[3].getNormal()).offset(directions[0].getNormal())
+                                      ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:146: error: cannot find symbol
+            new BlockPos(directions[3].getNormal()).offset(directions[0].getNormal())
+                                                                        ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:374: error: cannot find symbol
+        portal.setAxisW(Vec3.atLowerCornerOf(wDirection.getNormal()));
+                                                       ^
+  symbol:   method getNormal()
+  location: variable wDirection of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:375: error: cannot find symbol
+        portal.setAxisH(Vec3.atLowerCornerOf(hDirection.getNormal()));
+                                                       ^
+  symbol:   method getNormal()
+  location: variable hDirection of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:381: error: cannot find symbol
+                .getNormal()
+                ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/custom_portal_gen/PortalGenInfo.java:74: error: no suitable method found for create(ServerLevel)
+        T portal = entityType.create(fromWorld);
+                             ^
+    method EntityType.create(ServerLevel,Consumer<T>,BlockPos,EntitySpawnReason,boolean,boolean) is not applicable
+      (actual and formal argument lists differ in length)
+    method EntityType.create(Level,EntitySpawnReason) is not applicable
+      (actual and formal argument lists differ in length)
+    method EntityType.create(CompoundTag,Level,EntitySpawnReason) is not applicable
+      (actual and formal argument lists differ in length)
+  where T is a type-variable:
+    T extends Portal declared in method <T>createTemplatePortal(EntityType<T>)
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/custom_portal_gen/CustomPortalGeneration.java:265: error: cannot find symbol
+        world.getProfiler().push("custom_portal_gen_perform");
+             ^
+  symbol:   method getProfiler()
+  location: variable world of type ServerLevel
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/custom_portal_gen/CustomPortalGeneration.java:267: error: cannot find symbol
+        world.getProfiler().pop();
+             ^
+  symbol:   method getProfiler()
+  location: variable world of type ServerLevel
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/FastBlockAccess.java:40: error: cannot find symbol
+        int lowerCY = world.getMinSection();
+                           ^
+  symbol:   method getMinSection()
+  location: variable world of type Level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/FastBlockAccess.java:43: error: cannot find symbol
+        int upperCY = world.getMaxSection();
+                           ^
+  symbol:   method getMaxSection()
+  location: variable world of type Level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/FastBlockAccess.java:63: error: cannot find symbol
+        int minSectionY = world.getMinSection();
+                               ^
+  symbol:   method getMinSection()
+  location: variable world of type Level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/FastBlockAccess.java:64: error: cannot find symbol
+        int maxSectionYExclusive = world.getMaxSection();
+                                        ^
+  symbol:   method getMaxSection()
+  location: variable world of type Level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/portal_generation/IntrinsicPortalGeneration.java:134: error: method createPortalBlocks in class PortalShape cannot be applied to given types;
+        areaHelper.createPortalBlocks();
+                  ^
+  required: LevelAccessor
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/collision/PortalCollisionHandler.java:79: error: cannot find symbol
+        entity.level().getProfiler().push("cross_portal_collision");
+                      ^
+  symbol:   method getProfiler()
+  location: class Level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/collision/PortalCollisionHandler.java:87: error: cannot find symbol
+        entity.level().getProfiler().pop();
+                      ^
+  symbol:   method getProfiler()
+  location: class Level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/compat/sodium_compatibility/SodiumInterface.java:80: warning: [removal] SpriteUtil in net.caffeinemc.mods.sodium.client.render.texture has been deprecated and marked for removal
+            SpriteUtil.markSpriteActive(sprite);
+            ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/compat/sodium_compatibility/SodiumInterface.java:80: warning: [removal] markSpriteActive(TextureAtlasSprite) in SpriteUtil has been deprecated and marked for removal
+            SpriteUtil.markSpriteActive(sprite);
+                      ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+100 errors
+2 warnings
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:107: error: method build in class FabricEntityTypeBuilder<T> cannot be applied to given types;
+              .build();
+              ^
+    required: ResourceKey<EntityType<?>>
+    found:    no arguments
+    reason: actual and formal argument lists differ in length
+    where T is a type-variable:
+      T extends Entity declared in class FabricEntityTypeBuilder
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/DelegatedChunkGenerator.java:119: error: method createStructures in class ChunkGenerator cannot be applied to given types;
+          super.createStructures(registryAccess, chunkGeneratorStructureState, structureManager, chunkAccess, structureTemplateManager);
+               ^
+    required: RegistryAccess,ChunkGeneratorStructureState,StructureManager,ChunkAccess,StructureTemplateManager,ResourceKey<Level>
+    found:    RegistryAccess,ChunkGeneratorStructureState,StructureManager,ChunkAccess,StructureTemplateManager
+    reason: actual and formal argument lists differ in length
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/portal_generation/IntrinsicPortalGeneration.java:134: error: method createPortalBlocks in class PortalShape cannot be applied to given types;
+          areaHelper.createPortalBlocks();
+                    ^
+    required: LevelAccessor
+    found:    no arguments
+    reason: actual and formal argument lists differ in length
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/dim_stack/DimEntryWidget.java:122: error: no suitable method found for blit(@org.jetbrains.annotations.Nullable ResourceLocation,int,int,float,float,int,int,int,int)
+              guiGraphics.blit(
+                         ^
+      method GuiGraphics.blit(Function<ResourceLocation,RenderType>,ResourceLocation,int,int,float,float,int,int,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+      method GuiGraphics.blit(Function<ResourceLocation,RenderType>,ResourceLocation,int,int,float,float,int,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+      method GuiGraphics.blit(Function<ResourceLocation,RenderType>,ResourceLocation,int,int,float,float,int,int,int,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+      method GuiGraphics.blit(Function<ResourceLocation,RenderType>,ResourceLocation,int,int,float,float,int,int,int,int,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:1057: error: no suitable method found for getNearest(double,double,double)
+          return Direction.getNearest(
+                          ^
+      method Direction.getNearest(int,int,int,Direction) is not applicable
+        (actual and formal argument lists differ in length)
+      method Direction.getNearest(Vec3i,Direction) is not applicable
+        (actual and formal argument lists differ in length)
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:1660: error: no suitable method found for getNearest(double,double,double)
+          return Direction.getNearest(
+                          ^
+      method Direction.getNearest(int,int,int,Direction) is not applicable
+        (actual and formal argument lists differ in length)
+      method Direction.getNearest(Vec3i,Direction) is not applicable
+        (actual and formal argument lists differ in length)
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandInteraction.java:239: error: no suitable method found for create(ServerLevel)
+          Portal portal = Portal.ENTITY_TYPE.create(McHelper.getServerWorld(firstSideDimension));
+                                            ^
+      method EntityType.create(ServerLevel,Consumer<Portal>,BlockPos,EntitySpawnReason,boolean,boolean) is not applicable
+        (actual and formal argument lists differ in length)
+      method EntityType.create(Level,EntitySpawnReason) is not applicable
+        (actual and formal argument lists differ in length)
+      method EntityType.create(CompoundTag,Level,EntitySpawnReason) is not applicable
+        (actual and formal argument lists differ in length)
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandInteraction.java:819: error: no suitable method found for create(Level)
+          Portal portal = Portal.ENTITY_TYPE.create(player.level());
+                                            ^
+      method EntityType.create(ServerLevel,Consumer<Portal>,BlockPos,EntitySpawnReason,boolean,boolean) is not applicable
+        (actual and formal argument lists differ in length)
+      method EntityType.create(Level,EntitySpawnReason) is not applicable
+        (actual and formal argument lists differ in length)
+      method EntityType.create(CompoundTag,Level,EntitySpawnReason) is not applicable
+        (actual and formal argument lists differ in length)
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/custom_portal_gen/PortalGenInfo.java:74: error: no suitable method found for create(ServerLevel)
+          T portal = entityType.create(fromWorld);
+                               ^
+      method EntityType.create(ServerLevel,Consumer<T>,BlockPos,EntitySpawnReason,boolean,boolean) is not applicable
+        (actual and formal argument lists differ in length)
+      method EntityType.create(Level,EntitySpawnReason) is not applicable
+        (actual and formal argument lists differ in length)
+      method EntityType.create(CompoundTag,Level,EntitySpawnReason) is not applicable
+        (actual and formal argument lists differ in length)
+    where T is a type-variable:
+      T extends Portal declared in method <T>createTemplatePortal(EntityType<T>)
+  Note: Recompile with -Xlint:deprecation for details.
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/render/PortalEntityRenderer.java:19: error: wrong number of type arguments; required 2
+  public class PortalEntityRenderer extends EntityRenderer<Portal> {
+                                                          ^
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/render/LoadingIndicatorRenderer.java:10: error: wrong number of type arguments; required 2
+  public class LoadingIndicatorRenderer extends EntityRenderer<LoadingIndicatorEntity> {
+                                                              ^
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:22: error: cannot find symbol
+  import net.minecraft.world.InteractionResultHolder;
+                            ^
+    symbol:   class InteractionResultHolder
+    location: package net.minecraft.world
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:182: error: cannot find symbol
+      public InteractionResultHolder<ItemStack> use(Level world, Player player, InteractionHand hand) {
+             ^
+    symbol:   class InteractionResultHolder
+    location: class PortalWandItem
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/CommandStickItem.java:21: error: cannot find symbol
+  import net.minecraft.world.InteractionResultHolder;
+                            ^
+    symbol:   class InteractionResultHolder
+    location: package net.minecraft.world
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/CommandStickItem.java:110: error: cannot find symbol
+      public InteractionResultHolder<ItemStack> use(Level world, Player player, InteractionHand hand) {
+             ^
+    symbol:   class InteractionResultHolder
+    location: class CommandStickItem
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/DelegatedChunkGenerator.java:58: error: cannot find symbol
+      public void applyCarvers(WorldGenRegion worldGenRegion, long l, RandomState randomState, BiomeManager biomeManager, StructureManager structureManager, ChunkAccess chunkAccess, GenerationStep.Carving carving) {
+                                                                                                                                                                                                    ^
+    symbol:   class Carving
+    location: class GenerationStep
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/render/ViewAreaRenderer.java:11: error: cannot find symbol
+  import net.minecraft.client.renderer.ShaderInstance;
+                                      ^
+    symbol:   class ShaderInstance
+    location: package net.minecraft.client.renderer
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/platform_specific/mixin/common/MixinServerPlayerEntity_MA.java:6: error: cannot find symbol
+  import net.minecraft.world.level.portal.DimensionTransition;
+                                         ^
+    symbol:   class DimensionTransition
+    location: package net.minecraft.world.level.portal
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/platform_specific/mixin/common/MixinServerPlayerEntity_MA.java:21: error: cannot find symbol
+          DimensionTransition dimensionTransition, CallbackInfoReturnable<Entity> cir
+          ^
+    symbol:   class DimensionTransition
+    location: class MixinServerPlayerEntity_MA
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/position_sync/MixinServerGamePacketListenerImpl.java:13: error: cannot find symbol
+  import net.minecraft.world.entity.RelativeMovement;
+                                   ^
+    symbol:   class RelativeMovement
+    location: package net.minecraft.world.entity
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/position_sync/MixinServerGamePacketListenerImpl.java:183: error: cannot find symbol
+          Set<RelativeMovement> relativeAttrs
+              ^
+    symbol:   class RelativeMovement
+    location: class MixinServerGamePacketListenerImpl
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEDistanceManager.java:4: error: cannot find symbol
+  import net.minecraft.server.level.ChunkTaskPriorityQueueSorter;
+                                   ^
+    symbol:   class ChunkTaskPriorityQueueSorter
+    location: package net.minecraft.server.level
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEDistanceManager.java:22: error: cannot find symbol
+      ChunkTaskPriorityQueueSorter ip_getTicketThrottler();
+      ^
+    symbol:   class ChunkTaskPriorityQueueSorter
+    location: interface IEDistanceManager
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:3: error: cannot find symbol
+  import net.minecraft.server.level.ChunkTaskPriorityQueueSorter;
+                                   ^
+    symbol:   class ChunkTaskPriorityQueueSorter
+    location: package net.minecraft.server.level
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:4: error: cannot find symbol
+  import net.minecraft.util.thread.ProcessorMailbox;
+                                  ^
+    symbol:   class ProcessorMailbox
+    location: package net.minecraft.util.thread
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:12: error: cannot find symbol
+      ProcessorMailbox<StrictQueue.IntRunnable> ip_getMailBox();
+      ^
+    symbol:   class ProcessorMailbox
+    location: interface IEChunkTaskPriorityQueueSorter
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:12: error: cannot find symbol
+      ProcessorMailbox<StrictQueue.IntRunnable> ip_getMailBox();
+                                  ^
+    symbol:   class IntRunnable
+    location: interface StrictQueue
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:191: error: cannot find symbol
+                      return new InteractionResultHolder<>(InteractionResult.SUCCESS, itemStack);
+                                 ^
+    symbol:   class InteractionResultHolder
+    location: class PortalWandItem
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/PeripheralModMain.java:35: error: cannot find symbol
+          new Block(FabricBlockSettings.of().noOcclusion().isRedstoneConductor((a, b, c) -> false));
+                    ^
+    symbol:   variable FabricBlockSettings
+    location: class PeripheralModMain
+  Note: Recompile with -Xlint:unchecked for details.
+  Note: Some input files use or override a deprecated API.
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/dim_stack/DimListWidget.java:80: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/CommandStickItem.java:183: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/DelegatedChunkGenerator.java:57: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/DelegatedChunkGenerator.java:117: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/compat/sodium_compatibility/SodiumInterface.java:80: warning: [removal] SpriteUtil in net.caffeinemc.mods.sodium.client.render.texture has been deprecated and marked for removal
+              SpriteUtil.markSpriteActive(sprite);
+              ^
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/compat/sodium_compatibility/SodiumInterface.java:80: warning: [removal] markSpriteActive(TextureAtlasSprite) in SpriteUtil has been deprecated and marked for removal
+              SpriteUtil.markSpriteActive(sprite);
+                        ^
+  Note: Some input files use unchecked or unsafe operations.
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/MiscNetworking.java:55: error: cannot find symbol
+              Registry<DimensionType> dimensionTypes = registryManager.registryOrThrow(Registries.DIMENSION_TYPE);
+                                                                      ^
+    symbol:   method registryOrThrow(ResourceKey<Registry<DimensionType>>)
+    location: variable registryManager of type RegistryAccess
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/CustomTextOverlay.java:110: error: cannot find symbol
+          minecraft.getProfiler().push("imm_ptl_custom_overlay");
+                   ^
+    symbol:   method getProfiler()
+    location: variable minecraft of type Minecraft
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/CustomTextOverlay.java:131: error: cannot find symbol
+          minecraft.getProfiler().pop();
+                   ^
+    symbol:   method getProfiler()
+    location: variable minecraft of type Minecraft
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/Helper.java:222: error: cannot find symbol
+          ).getNormal();
+           ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/Helper.java:409: error: cannot find symbol
+          Vec3 shrinkVec = Vec3.atLowerCornerOf(direction.getNormal()).scale(size);
+                                                         ^
+    symbol:   method getNormal()
+    location: variable direction of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntBox.java:57: error: cannot find symbol
+                  ).getNormal(),
+                   ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntBox.java:67: error: cannot find symbol
+                  h.offset(Helper.scale(direction.getNormal(), n))
+                                                 ^
+    symbol:   method getNormal()
+    location: variable direction of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntBox.java:72: error: cannot find symbol
+                  l.offset(Helper.scale(direction.getNormal(), n)),
+                                                 ^
+    symbol:   method getNormal()
+    location: variable direction of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:67: error: cannot find symbol
+              this.transformedX.getNormal(),
+                               ^
+    symbol:   method getNormal()
+    location: variable transformedX of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:68: error: cannot find symbol
+              this.transformedY.getNormal(),
+                               ^
+    symbol:   method getNormal()
+    location: variable transformedY of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:69: error: cannot find symbol
+              this.transformedZ.getNormal()
+                               ^
+    symbol:   method getNormal()
+    location: variable transformedZ of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:79: error: cannot find symbol
+          BlockPos transformedVec = transform(direction.getNormal());
+                                                       ^
+    symbol:   method getNormal()
+    location: variable direction of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:80: error: cannot find symbol
+          return Direction.fromDelta(
+                          ^
+    symbol:   method fromDelta(int,int,int)
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:90: error: cannot find symbol
+          Direction result = Direction.fromDelta(
+                                      ^
+    symbol:   method fromDelta(int,int,int)
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:35: error: cannot find symbol
+          x = d1.getNormal();
+                ^
+    symbol:   method getNormal()
+    location: variable d1 of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:36: error: cannot find symbol
+          y = d2.getNormal();
+                ^
+    symbol:   method getNormal()
+    location: variable d2 of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:37: error: cannot find symbol
+          z = d3.getNormal();
+                ^
+    symbol:   method getNormal()
+    location: variable d3 of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:57: error: cannot find symbol
+          BlockPos vec = transform(direction.getNormal());
+                                            ^
+    symbol:   method getNormal()
+    location: variable direction of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:58: error: cannot find symbol
+          return Direction.fromDelta(vec.getX(), vec.getY(), vec.getZ());
+                          ^
+    symbol:   method fromDelta(int,int,int)
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:1656: error: cannot find symbol
+          Vec3 oldGravityVec = Vec3.atLowerCornerOf(oldGravityDir.getNormal());
+                                                                 ^
+    symbol:   method getNormal()
+    location: variable oldGravityDir of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/PortalRenderInfo.java:213: error: cannot find symbol
+          ProfilerFiller profiler = Minecraft.getInstance().getProfiler();
+                                                           ^
+    symbol:   method getProfiler()
+    location: class Minecraft
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/dim_stack/DimStackManagement.java:146: error: cannot find symbol
+                      for (int y = chunk.getMinBuildHeight(); y < chunk.getMaxBuildHeight(); y++) {
+                                        ^
+    symbol:   method getMinBuildHeight()
+    location: variable chunk of type ChunkAccess
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/dim_stack/DimStackManagement.java:146: error: cannot find symbol
+                      for (int y = chunk.getMinBuildHeight(); y < chunk.getMaxBuildHeight(); y++) {
+                                                                       ^
+    symbol:   method getMaxBuildHeight()
+    location: variable chunk of type ChunkAccess
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:252: error: cannot find symbol
+          player.sendSystemMessage(Component.translatable("imm_ptl.wand.settings_1"));
+                ^
+    symbol:   method sendSystemMessage(MutableComponent)
+    location: variable player of type Player
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:253: error: cannot find symbol
+          player.sendSystemMessage(Component.translatable("imm_ptl.wand.settings_alignment"));
+                ^
+    symbol:   method sendSystemMessage(MutableComponent)
+    location: variable player of type Player
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:271: error: cannot find symbol
+          player.sendSystemMessage(
+                ^
+    symbol:   method sendSystemMessage(MutableComponent)
+    location: variable player of type Player
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:275: error: cannot find symbol
+          player.sendSystemMessage(Component.translatable(
+                ^
+    symbol:   method sendSystemMessage(MutableComponent)
+    location: variable player of type Player
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/CommandStickItem.java:128: error: cannot find symbol
+              CommandSourceStack commandSource = player.createCommandSourceStack().withPermission(2);
+                                                       ^
+    symbol:   method createCommandSourceStack()
+    location: variable player of type Player
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:194: error: cannot find symbol
+              rm.registryOrThrow(Registries.BIOME).asLookup(),
+                ^
+    symbol:   method registryOrThrow(ResourceKey<Registry<Biome>>)
+    location: variable rm of type RegistryAccess
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:195: error: cannot find symbol
+              rm.registryOrThrow(Registries.DENSITY_FUNCTION).asLookup(),
+                ^
+    symbol:   method registryOrThrow(ResourceKey<Registry<DensityFunction>>)
+    location: variable rm of type RegistryAccess
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:196: error: cannot find symbol
+              rm.registryOrThrow(Registries.NOISE).asLookup(),
+                ^
+    symbol:   method registryOrThrow(ResourceKey<Registry<NoiseParameters>>)
+    location: variable rm of type RegistryAccess
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:197: error: cannot find symbol
+              rm.registryOrThrow(Registries.NOISE_SETTINGS).asLookup(),
+                ^
+    symbol:   method registryOrThrow(ResourceKey<Registry<NoiseGeneratorSettings>>)
+    location: variable rm of type RegistryAccess
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:198: error: cannot find symbol
+              rm.registryOrThrow(Registries.MULTI_NOISE_BIOME_SOURCE_PARAMETER_LIST).asLookup(),
+                ^
+    symbol:   method registryOrThrow(ResourceKey<Registry<MultiNoiseBiomeSourceParameterList>>)
+    location: variable rm of type RegistryAccess
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:205: error: cannot find symbol
+              rm.registryOrThrow(Registries.BIOME).asLookup(),
+                ^
+    symbol:   method registryOrThrow(ResourceKey<Registry<Biome>>)
+    location: variable rm of type RegistryAccess
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:206: error: cannot find symbol
+              rm.registryOrThrow(Registries.NOISE_SETTINGS).asLookup()
+                ^
+    symbol:   method registryOrThrow(ResourceKey<Registry<NoiseGeneratorSettings>>)
+    location: variable rm of type RegistryAccess
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:211: error: cannot find symbol
+          Registry<Biome> biomeRegistry = rm.registryOrThrow(Registries.BIOME);
+                                            ^
+    symbol:   method registryOrThrow(ResourceKey<Registry<Biome>>)
+    location: variable rm of type RegistryAccess
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:213: error: cannot find symbol
+          Holder.Reference<Biome> plainsHolder = biomeRegistry.getHolderOrThrow(Biomes.PLAINS);
+                                                              ^
+    symbol:   method getHolderOrThrow(ResourceKey<Biome>)
+    location: variable biomeRegistry of type Registry<Biome>
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/PortalHelperItem.java:28: error: cannot find symbol
+                      context.getPlayer().sendSystemMessage(
+                                         ^
+    symbol:   method sendSystemMessage(MutableComponent)
+    location: class Player
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:133: error: cannot find symbol
+                  blockPos.offset(directions[0].getNormal()),
+                                               ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:134: error: cannot find symbol
+                  blockPos.offset(directions[1].getNormal()),
+                                               ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:135: error: cannot find symbol
+                  blockPos.offset(directions[2].getNormal()),
+                                               ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:136: error: cannot find symbol
+                  blockPos.offset(directions[3].getNormal())
+                                               ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:143: error: cannot find symbol
+              new BlockPos(directions[0].getNormal()).offset(directions[1].getNormal()),
+                                        ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:143: error: cannot find symbol
+              new BlockPos(directions[0].getNormal()).offset(directions[1].getNormal()),
+                                                                          ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:144: error: cannot find symbol
+              new BlockPos(directions[1].getNormal()).offset(directions[2].getNormal()),
+                                        ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:144: error: cannot find symbol
+              new BlockPos(directions[1].getNormal()).offset(directions[2].getNormal()),
+                                                                          ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:145: error: cannot find symbol
+              new BlockPos(directions[2].getNormal()).offset(directions[3].getNormal()),
+                                        ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:145: error: cannot find symbol
+              new BlockPos(directions[2].getNormal()).offset(directions[3].getNormal()),
+                                                                          ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:146: error: cannot find symbol
+              new BlockPos(directions[3].getNormal()).offset(directions[0].getNormal())
+                                        ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:146: error: cannot find symbol
+              new BlockPos(directions[3].getNormal()).offset(directions[0].getNormal())
+                                                                          ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:374: error: cannot find symbol
+          portal.setAxisW(Vec3.atLowerCornerOf(wDirection.getNormal()));
+                                                         ^
+    symbol:   method getNormal()
+    location: variable wDirection of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:375: error: cannot find symbol
+          portal.setAxisH(Vec3.atLowerCornerOf(hDirection.getNormal()));
+                                                         ^
+    symbol:   method getNormal()
+    location: variable hDirection of type Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:381: error: cannot find symbol
+                  .getNormal()
+                  ^
+    symbol:   method getNormal()
+    location: class Direction
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/custom_portal_gen/CustomPortalGeneration.java:265: error: cannot find symbol
+          world.getProfiler().push("custom_portal_gen_perform");
+               ^
+    symbol:   method getProfiler()
+    location: variable world of type ServerLevel
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/custom_portal_gen/CustomPortalGeneration.java:267: error: cannot find symbol
+          world.getProfiler().pop();
+               ^
+    symbol:   method getProfiler()
+    location: variable world of type ServerLevel
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/FastBlockAccess.java:40: error: cannot find symbol
+          int lowerCY = world.getMinSection();
+                             ^
+    symbol:   method getMinSection()
+    location: variable world of type Level
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/FastBlockAccess.java:43: error: cannot find symbol
+          int upperCY = world.getMaxSection();
+                             ^
+    symbol:   method getMaxSection()
+    location: variable world of type Level
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/FastBlockAccess.java:63: error: cannot find symbol
+          int minSectionY = world.getMinSection();
+                                 ^
+    symbol:   method getMinSection()
+    location: variable world of type Level
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/FastBlockAccess.java:64: error: cannot find symbol
+          int maxSectionYExclusive = world.getMaxSection();
+                                          ^
+    symbol:   method getMaxSection()
+    location: variable world of type Level
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/collision/PortalCollisionHandler.java:79: error: cannot find symbol
+          entity.level().getProfiler().push("cross_portal_collision");
+                        ^
+    symbol:   method getProfiler()
+    location: class Level
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/collision/PortalCollisionHandler.java:87: error: cannot find symbol
+          entity.level().getProfiler().pop();
+                        ^
+    symbol:   method getProfiler()
+    location: class Level
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:961: error: makeBoundingBox() in Portal cannot override makeBoundingBox() in Entity
+      protected @NotNull AABB makeBoundingBox() {
+                              ^
+    overridden method is final
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:140: error: incompatible types: inference variable T has incompatible bounds
+          ).collect(Collectors.toSet());
+                   ^
+      equality constraints: BlockPos
+      lower bounds: Object
+    where T is a type-variable:
+      T extends Object declared in method <T>toSet()
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:83: error: Portal is not abstract and does not override abstract method hurtServer(ServerLevel,DamageSource,float) in Entity
+  public class Portal extends Entity implements
+         ^
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/ErrorTerrainGenerator.java:36: error: ErrorTerrainGenerator is not abstract and does not override abstract method applyCarvers(WorldGenRegion,long,RandomState,BiomeManager,StructureManager,ChunkAccess) in ChunkGenerator
+  public class ErrorTerrainGenerator extends DelegatedChunkGenerator {
+         ^
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:9: error: cannot find symbol
+  @Mixin(ChunkTaskPriorityQueueSorter.class)
+         ^
+    symbol: class ChunkTaskPriorityQueueSorter
+  /home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/PeripheralModMain.java:7: error: package net.fabricmc.fabric.api.object.builder.v1.block does not exist
+  import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
+                                                        ^
+  100 errors
+  2 warnings
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':compileJava'.
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:130)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:293)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:128)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler output below.
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:107: error: method build in class FabricEntityTypeBuilder<T> cannot be applied to given types;
+            .build();
+            ^
+  required: ResourceKey<EntityType<?>>
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+  where T is a type-variable:
+    T extends Entity declared in class FabricEntityTypeBuilder
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/DelegatedChunkGenerator.java:119: error: method createStructures in class ChunkGenerator cannot be applied to given types;
+        super.createStructures(registryAccess, chunkGeneratorStructureState, structureManager, chunkAccess, structureTemplateManager);
+             ^
+  required: RegistryAccess,ChunkGeneratorStructureState,StructureManager,ChunkAccess,StructureTemplateManager,ResourceKey<Level>
+  found:    RegistryAccess,ChunkGeneratorStructureState,StructureManager,ChunkAccess,StructureTemplateManager
+  reason: actual and formal argument lists differ in length
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/portal_generation/IntrinsicPortalGeneration.java:134: error: method createPortalBlocks in class PortalShape cannot be applied to given types;
+        areaHelper.createPortalBlocks();
+                  ^
+  required: LevelAccessor
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/dim_stack/DimEntryWidget.java:122: error: no suitable method found for blit(@org.jetbrains.annotations.Nullable ResourceLocation,int,int,float,float,int,int,int,int)
+            guiGraphics.blit(
+                       ^
+    method GuiGraphics.blit(Function<ResourceLocation,RenderType>,ResourceLocation,int,int,float,float,int,int,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method GuiGraphics.blit(Function<ResourceLocation,RenderType>,ResourceLocation,int,int,float,float,int,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method GuiGraphics.blit(Function<ResourceLocation,RenderType>,ResourceLocation,int,int,float,float,int,int,int,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method GuiGraphics.blit(Function<ResourceLocation,RenderType>,ResourceLocation,int,int,float,float,int,int,int,int,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:1057: error: no suitable method found for getNearest(double,double,double)
+        return Direction.getNearest(
+                        ^
+    method Direction.getNearest(int,int,int,Direction) is not applicable
+      (actual and formal argument lists differ in length)
+    method Direction.getNearest(Vec3i,Direction) is not applicable
+      (actual and formal argument lists differ in length)
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:1660: error: no suitable method found for getNearest(double,double,double)
+        return Direction.getNearest(
+                        ^
+    method Direction.getNearest(int,int,int,Direction) is not applicable
+      (actual and formal argument lists differ in length)
+    method Direction.getNearest(Vec3i,Direction) is not applicable
+      (actual and formal argument lists differ in length)
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandInteraction.java:239: error: no suitable method found for create(ServerLevel)
+        Portal portal = Portal.ENTITY_TYPE.create(McHelper.getServerWorld(firstSideDimension));
+                                          ^
+    method EntityType.create(ServerLevel,Consumer<Portal>,BlockPos,EntitySpawnReason,boolean,boolean) is not applicable
+      (actual and formal argument lists differ in length)
+    method EntityType.create(Level,EntitySpawnReason) is not applicable
+      (actual and formal argument lists differ in length)
+    method EntityType.create(CompoundTag,Level,EntitySpawnReason) is not applicable
+      (actual and formal argument lists differ in length)
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandInteraction.java:819: error: no suitable method found for create(Level)
+        Portal portal = Portal.ENTITY_TYPE.create(player.level());
+                                          ^
+    method EntityType.create(ServerLevel,Consumer<Portal>,BlockPos,EntitySpawnReason,boolean,boolean) is not applicable
+      (actual and formal argument lists differ in length)
+    method EntityType.create(Level,EntitySpawnReason) is not applicable
+      (actual and formal argument lists differ in length)
+    method EntityType.create(CompoundTag,Level,EntitySpawnReason) is not applicable
+      (actual and formal argument lists differ in length)
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/custom_portal_gen/PortalGenInfo.java:74: error: no suitable method found for create(ServerLevel)
+        T portal = entityType.create(fromWorld);
+                             ^
+    method EntityType.create(ServerLevel,Consumer<T>,BlockPos,EntitySpawnReason,boolean,boolean) is not applicable
+      (actual and formal argument lists differ in length)
+    method EntityType.create(Level,EntitySpawnReason) is not applicable
+      (actual and formal argument lists differ in length)
+    method EntityType.create(CompoundTag,Level,EntitySpawnReason) is not applicable
+      (actual and formal argument lists differ in length)
+  where T is a type-variable:
+    T extends Portal declared in method <T>createTemplatePortal(EntityType<T>)
+Note: Recompile with -Xlint:deprecation for details.
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/render/PortalEntityRenderer.java:19: error: wrong number of type arguments; required 2
+public class PortalEntityRenderer extends EntityRenderer<Portal> {
+                                                        ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/render/LoadingIndicatorRenderer.java:10: error: wrong number of type arguments; required 2
+public class LoadingIndicatorRenderer extends EntityRenderer<LoadingIndicatorEntity> {
+                                                            ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:22: error: cannot find symbol
+import net.minecraft.world.InteractionResultHolder;
+                          ^
+  symbol:   class InteractionResultHolder
+  location: package net.minecraft.world
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:182: error: cannot find symbol
+    public InteractionResultHolder<ItemStack> use(Level world, Player player, InteractionHand hand) {
+           ^
+  symbol:   class InteractionResultHolder
+  location: class PortalWandItem
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/CommandStickItem.java:21: error: cannot find symbol
+import net.minecraft.world.InteractionResultHolder;
+                          ^
+  symbol:   class InteractionResultHolder
+  location: package net.minecraft.world
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/CommandStickItem.java:110: error: cannot find symbol
+    public InteractionResultHolder<ItemStack> use(Level world, Player player, InteractionHand hand) {
+           ^
+  symbol:   class InteractionResultHolder
+  location: class CommandStickItem
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/DelegatedChunkGenerator.java:58: error: cannot find symbol
+    public void applyCarvers(WorldGenRegion worldGenRegion, long l, RandomState randomState, BiomeManager biomeManager, StructureManager structureManager, ChunkAccess chunkAccess, GenerationStep.Carving carving) {
+                                                                                                                                                                                                  ^
+  symbol:   class Carving
+  location: class GenerationStep
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/render/ViewAreaRenderer.java:11: error: cannot find symbol
+import net.minecraft.client.renderer.ShaderInstance;
+                                    ^
+  symbol:   class ShaderInstance
+  location: package net.minecraft.client.renderer
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/platform_specific/mixin/common/MixinServerPlayerEntity_MA.java:6: error: cannot find symbol
+import net.minecraft.world.level.portal.DimensionTransition;
+                                       ^
+  symbol:   class DimensionTransition
+  location: package net.minecraft.world.level.portal
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/platform_specific/mixin/common/MixinServerPlayerEntity_MA.java:21: error: cannot find symbol
+        DimensionTransition dimensionTransition, CallbackInfoReturnable<Entity> cir
+        ^
+  symbol:   class DimensionTransition
+  location: class MixinServerPlayerEntity_MA
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/position_sync/MixinServerGamePacketListenerImpl.java:13: error: cannot find symbol
+import net.minecraft.world.entity.RelativeMovement;
+                                 ^
+  symbol:   class RelativeMovement
+  location: package net.minecraft.world.entity
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/position_sync/MixinServerGamePacketListenerImpl.java:183: error: cannot find symbol
+        Set<RelativeMovement> relativeAttrs
+            ^
+  symbol:   class RelativeMovement
+  location: class MixinServerGamePacketListenerImpl
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEDistanceManager.java:4: error: cannot find symbol
+import net.minecraft.server.level.ChunkTaskPriorityQueueSorter;
+                                 ^
+  symbol:   class ChunkTaskPriorityQueueSorter
+  location: package net.minecraft.server.level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEDistanceManager.java:22: error: cannot find symbol
+    ChunkTaskPriorityQueueSorter ip_getTicketThrottler();
+    ^
+  symbol:   class ChunkTaskPriorityQueueSorter
+  location: interface IEDistanceManager
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:3: error: cannot find symbol
+import net.minecraft.server.level.ChunkTaskPriorityQueueSorter;
+                                 ^
+  symbol:   class ChunkTaskPriorityQueueSorter
+  location: package net.minecraft.server.level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:4: error: cannot find symbol
+import net.minecraft.util.thread.ProcessorMailbox;
+                                ^
+  symbol:   class ProcessorMailbox
+  location: package net.minecraft.util.thread
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:12: error: cannot find symbol
+    ProcessorMailbox<StrictQueue.IntRunnable> ip_getMailBox();
+    ^
+  symbol:   class ProcessorMailbox
+  location: interface IEChunkTaskPriorityQueueSorter
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:12: error: cannot find symbol
+    ProcessorMailbox<StrictQueue.IntRunnable> ip_getMailBox();
+                                ^
+  symbol:   class IntRunnable
+  location: interface StrictQueue
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:191: error: cannot find symbol
+                    return new InteractionResultHolder<>(InteractionResult.SUCCESS, itemStack);
+                               ^
+  symbol:   class InteractionResultHolder
+  location: class PortalWandItem
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/PeripheralModMain.java:35: error: cannot find symbol
+        new Block(FabricBlockSettings.of().noOcclusion().isRedstoneConductor((a, b, c) -> false));
+                  ^
+  symbol:   variable FabricBlockSettings
+  location: class PeripheralModMain
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some input files use or override a deprecated API.
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/dim_stack/DimListWidget.java:80: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/CommandStickItem.java:183: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/DelegatedChunkGenerator.java:57: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/DelegatedChunkGenerator.java:117: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/compat/sodium_compatibility/SodiumInterface.java:80: warning: [removal] SpriteUtil in net.caffeinemc.mods.sodium.client.render.texture has been deprecated and marked for removal
+            SpriteUtil.markSpriteActive(sprite);
+            ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/compat/sodium_compatibility/SodiumInterface.java:80: warning: [removal] markSpriteActive(TextureAtlasSprite) in SpriteUtil has been deprecated and marked for removal
+            SpriteUtil.markSpriteActive(sprite);
+                      ^
+Note: Some input files use unchecked or unsafe operations.
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/MiscNetworking.java:55: error: cannot find symbol
+            Registry<DimensionType> dimensionTypes = registryManager.registryOrThrow(Registries.DIMENSION_TYPE);
+                                                                    ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<DimensionType>>)
+  location: variable registryManager of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/CustomTextOverlay.java:110: error: cannot find symbol
+        minecraft.getProfiler().push("imm_ptl_custom_overlay");
+                 ^
+  symbol:   method getProfiler()
+  location: variable minecraft of type Minecraft
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/CustomTextOverlay.java:131: error: cannot find symbol
+        minecraft.getProfiler().pop();
+                 ^
+  symbol:   method getProfiler()
+  location: variable minecraft of type Minecraft
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/Helper.java:222: error: cannot find symbol
+        ).getNormal();
+         ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/Helper.java:409: error: cannot find symbol
+        Vec3 shrinkVec = Vec3.atLowerCornerOf(direction.getNormal()).scale(size);
+                                                       ^
+  symbol:   method getNormal()
+  location: variable direction of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntBox.java:57: error: cannot find symbol
+                ).getNormal(),
+                 ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntBox.java:67: error: cannot find symbol
+                h.offset(Helper.scale(direction.getNormal(), n))
+                                               ^
+  symbol:   method getNormal()
+  location: variable direction of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntBox.java:72: error: cannot find symbol
+                l.offset(Helper.scale(direction.getNormal(), n)),
+                                               ^
+  symbol:   method getNormal()
+  location: variable direction of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:67: error: cannot find symbol
+            this.transformedX.getNormal(),
+                             ^
+  symbol:   method getNormal()
+  location: variable transformedX of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:68: error: cannot find symbol
+            this.transformedY.getNormal(),
+                             ^
+  symbol:   method getNormal()
+  location: variable transformedY of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:69: error: cannot find symbol
+            this.transformedZ.getNormal()
+                             ^
+  symbol:   method getNormal()
+  location: variable transformedZ of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:79: error: cannot find symbol
+        BlockPos transformedVec = transform(direction.getNormal());
+                                                     ^
+  symbol:   method getNormal()
+  location: variable direction of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:80: error: cannot find symbol
+        return Direction.fromDelta(
+                        ^
+  symbol:   method fromDelta(int,int,int)
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/AARotation.java:90: error: cannot find symbol
+        Direction result = Direction.fromDelta(
+                                    ^
+  symbol:   method fromDelta(int,int,int)
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:35: error: cannot find symbol
+        x = d1.getNormal();
+              ^
+  symbol:   method getNormal()
+  location: variable d1 of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:36: error: cannot find symbol
+        y = d2.getNormal();
+              ^
+  symbol:   method getNormal()
+  location: variable d2 of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:37: error: cannot find symbol
+        z = d3.getNormal();
+              ^
+  symbol:   method getNormal()
+  location: variable d3 of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:57: error: cannot find symbol
+        BlockPos vec = transform(direction.getNormal());
+                                          ^
+  symbol:   method getNormal()
+  location: variable direction of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/q_misc_util/my_util/IntMatrix3.java:58: error: cannot find symbol
+        return Direction.fromDelta(vec.getX(), vec.getY(), vec.getZ());
+                        ^
+  symbol:   method fromDelta(int,int,int)
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:1656: error: cannot find symbol
+        Vec3 oldGravityVec = Vec3.atLowerCornerOf(oldGravityDir.getNormal());
+                                                               ^
+  symbol:   method getNormal()
+  location: variable oldGravityDir of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/PortalRenderInfo.java:213: error: cannot find symbol
+        ProfilerFiller profiler = Minecraft.getInstance().getProfiler();
+                                                         ^
+  symbol:   method getProfiler()
+  location: class Minecraft
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/dim_stack/DimStackManagement.java:146: error: cannot find symbol
+                    for (int y = chunk.getMinBuildHeight(); y < chunk.getMaxBuildHeight(); y++) {
+                                      ^
+  symbol:   method getMinBuildHeight()
+  location: variable chunk of type ChunkAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/dim_stack/DimStackManagement.java:146: error: cannot find symbol
+                    for (int y = chunk.getMinBuildHeight(); y < chunk.getMaxBuildHeight(); y++) {
+                                                                     ^
+  symbol:   method getMaxBuildHeight()
+  location: variable chunk of type ChunkAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:252: error: cannot find symbol
+        player.sendSystemMessage(Component.translatable("imm_ptl.wand.settings_1"));
+              ^
+  symbol:   method sendSystemMessage(MutableComponent)
+  location: variable player of type Player
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:253: error: cannot find symbol
+        player.sendSystemMessage(Component.translatable("imm_ptl.wand.settings_alignment"));
+              ^
+  symbol:   method sendSystemMessage(MutableComponent)
+  location: variable player of type Player
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:271: error: cannot find symbol
+        player.sendSystemMessage(
+              ^
+  symbol:   method sendSystemMessage(MutableComponent)
+  location: variable player of type Player
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/wand/PortalWandItem.java:275: error: cannot find symbol
+        player.sendSystemMessage(Component.translatable(
+              ^
+  symbol:   method sendSystemMessage(MutableComponent)
+  location: variable player of type Player
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/CommandStickItem.java:128: error: cannot find symbol
+            CommandSourceStack commandSource = player.createCommandSourceStack().withPermission(2);
+                                                     ^
+  symbol:   method createCommandSourceStack()
+  location: variable player of type Player
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:194: error: cannot find symbol
+            rm.registryOrThrow(Registries.BIOME).asLookup(),
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<Biome>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:195: error: cannot find symbol
+            rm.registryOrThrow(Registries.DENSITY_FUNCTION).asLookup(),
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<DensityFunction>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:196: error: cannot find symbol
+            rm.registryOrThrow(Registries.NOISE).asLookup(),
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<NoiseParameters>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:197: error: cannot find symbol
+            rm.registryOrThrow(Registries.NOISE_SETTINGS).asLookup(),
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<NoiseGeneratorSettings>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:198: error: cannot find symbol
+            rm.registryOrThrow(Registries.MULTI_NOISE_BIOME_SOURCE_PARAMETER_LIST).asLookup(),
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<MultiNoiseBiomeSourceParameterList>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:205: error: cannot find symbol
+            rm.registryOrThrow(Registries.BIOME).asLookup(),
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<Biome>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:206: error: cannot find symbol
+            rm.registryOrThrow(Registries.NOISE_SETTINGS).asLookup()
+              ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<NoiseGeneratorSettings>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:211: error: cannot find symbol
+        Registry<Biome> biomeRegistry = rm.registryOrThrow(Registries.BIOME);
+                                          ^
+  symbol:   method registryOrThrow(ResourceKey<Registry<Biome>>)
+  location: variable rm of type RegistryAccess
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/AlternateDimensions.java:213: error: cannot find symbol
+        Holder.Reference<Biome> plainsHolder = biomeRegistry.getHolderOrThrow(Biomes.PLAINS);
+                                                            ^
+  symbol:   method getHolderOrThrow(ResourceKey<Biome>)
+  location: variable biomeRegistry of type Registry<Biome>
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/PortalHelperItem.java:28: error: cannot find symbol
+                    context.getPlayer().sendSystemMessage(
+                                       ^
+  symbol:   method sendSystemMessage(MutableComponent)
+  location: class Player
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:133: error: cannot find symbol
+                blockPos.offset(directions[0].getNormal()),
+                                             ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:134: error: cannot find symbol
+                blockPos.offset(directions[1].getNormal()),
+                                             ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:135: error: cannot find symbol
+                blockPos.offset(directions[2].getNormal()),
+                                             ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:136: error: cannot find symbol
+                blockPos.offset(directions[3].getNormal())
+                                             ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:143: error: cannot find symbol
+            new BlockPos(directions[0].getNormal()).offset(directions[1].getNormal()),
+                                      ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:143: error: cannot find symbol
+            new BlockPos(directions[0].getNormal()).offset(directions[1].getNormal()),
+                                                                        ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:144: error: cannot find symbol
+            new BlockPos(directions[1].getNormal()).offset(directions[2].getNormal()),
+                                      ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:144: error: cannot find symbol
+            new BlockPos(directions[1].getNormal()).offset(directions[2].getNormal()),
+                                                                        ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:145: error: cannot find symbol
+            new BlockPos(directions[2].getNormal()).offset(directions[3].getNormal()),
+                                      ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:145: error: cannot find symbol
+            new BlockPos(directions[2].getNormal()).offset(directions[3].getNormal()),
+                                                                        ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:146: error: cannot find symbol
+            new BlockPos(directions[3].getNormal()).offset(directions[0].getNormal())
+                                      ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:146: error: cannot find symbol
+            new BlockPos(directions[3].getNormal()).offset(directions[0].getNormal())
+                                                                        ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:374: error: cannot find symbol
+        portal.setAxisW(Vec3.atLowerCornerOf(wDirection.getNormal()));
+                                                       ^
+  symbol:   method getNormal()
+  location: variable wDirection of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:375: error: cannot find symbol
+        portal.setAxisH(Vec3.atLowerCornerOf(hDirection.getNormal()));
+                                                       ^
+  symbol:   method getNormal()
+  location: variable hDirection of type Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:381: error: cannot find symbol
+                .getNormal()
+                ^
+  symbol:   method getNormal()
+  location: class Direction
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/custom_portal_gen/CustomPortalGeneration.java:265: error: cannot find symbol
+        world.getProfiler().push("custom_portal_gen_perform");
+             ^
+  symbol:   method getProfiler()
+  location: variable world of type ServerLevel
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/custom_portal_gen/CustomPortalGeneration.java:267: error: cannot find symbol
+        world.getProfiler().pop();
+             ^
+  symbol:   method getProfiler()
+  location: variable world of type ServerLevel
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/FastBlockAccess.java:40: error: cannot find symbol
+        int lowerCY = world.getMinSection();
+                           ^
+  symbol:   method getMinSection()
+  location: variable world of type Level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/FastBlockAccess.java:43: error: cannot find symbol
+        int upperCY = world.getMaxSection();
+                           ^
+  symbol:   method getMaxSection()
+  location: variable world of type Level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/FastBlockAccess.java:63: error: cannot find symbol
+        int minSectionY = world.getMinSection();
+                               ^
+  symbol:   method getMinSection()
+  location: variable world of type Level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/FastBlockAccess.java:64: error: cannot find symbol
+        int maxSectionYExclusive = world.getMaxSection();
+                                        ^
+  symbol:   method getMaxSection()
+  location: variable world of type Level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/collision/PortalCollisionHandler.java:79: error: cannot find symbol
+        entity.level().getProfiler().push("cross_portal_collision");
+                      ^
+  symbol:   method getProfiler()
+  location: class Level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/collision/PortalCollisionHandler.java:87: error: cannot find symbol
+        entity.level().getProfiler().pop();
+                      ^
+  symbol:   method getProfiler()
+  location: class Level
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:961: error: makeBoundingBox() in Portal cannot override makeBoundingBox() in Entity
+    protected @NotNull AABB makeBoundingBox() {
+                            ^
+  overridden method is final
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/nether_portal/BlockPortalShape.java:140: error: incompatible types: inference variable T has incompatible bounds
+        ).collect(Collectors.toSet());
+                 ^
+    equality constraints: BlockPos
+    lower bounds: Object
+  where T is a type-variable:
+    T extends Object declared in method <T>toSet()
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/portal/Portal.java:83: error: Portal is not abstract and does not override abstract method hurtServer(ServerLevel,DamageSource,float) in Entity
+public class Portal extends Entity implements
+       ^
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/alternate_dimension/ErrorTerrainGenerator.java:36: error: ErrorTerrainGenerator is not abstract and does not override abstract method applyCarvers(WorldGenRegion,long,RandomState,BiomeManager,StructureManager,ChunkAccess) in ChunkGenerator
+public class ErrorTerrainGenerator extends DelegatedChunkGenerator {
+       ^
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/core/mixin/common/chunk_sync/IEChunkTaskPriorityQueueSorter.java:9: error: cannot find symbol
+@Mixin(ChunkTaskPriorityQueueSorter.class)
+       ^
+  symbol: class ChunkTaskPriorityQueueSorter
+/home/runner/work/ImmersivePortals-1.21.4/ImmersivePortals-1.21.4/src/src/main/java/qouteall/imm_ptl/peripheral/PeripheralModMain.java:7: error: package net.fabricmc.fabric.api.object.builder.v1.block does not exist
+import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
+                                                      ^
+100 errors
+2 warnings
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:89)
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:50)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.delegateAndHandleErrors(NormalizingJavaCompiler.java:98)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.ModuleApplicationNameWritingCompiler.execute(ModuleApplicationNameWritingCompiler.java:46)
+	at org.gradle.api.internal.tasks.compile.ModuleApplicationNameWritingCompiler.execute(ModuleApplicationNameWritingCompiler.java:36)
+	at org.gradle.jvm.toolchain.internal.DefaultToolchainJavaCompiler.execute(DefaultToolchainJavaCompiler.java:57)
+	at org.gradle.api.tasks.compile.JavaCompile.lambda$createToolchainCompiler$3(JavaCompile.java:206)
+	at org.gradle.api.internal.tasks.compile.CleaningJavaCompiler.execute(CleaningJavaCompiler.java:53)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalCompilerFactory.lambda$createRebuildAllCompiler$0(IncrementalCompilerFactory.java:55)
+	at org.gradle.api.internal.tasks.compile.incremental.SelectiveCompiler.execute(SelectiveCompiler.java:70)
+	at org.gradle.api.internal.tasks.compile.incremental.SelectiveCompiler.execute(SelectiveCompiler.java:44)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalResultStoringCompiler.execute(IncrementalResultStoringCompiler.java:66)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalResultStoringCompiler.execute(IncrementalResultStoringCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler$1.call(CompileJavaBuildOperationReportingCompiler.java:64)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler$1.call(CompileJavaBuildOperationReportingCompiler.java:48)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler.execute(CompileJavaBuildOperationReportingCompiler.java:48)
+	at org.gradle.api.tasks.compile.JavaCompile.performCompilation(JavaCompile.java:224)
+	at org.gradle.api.tasks.compile.JavaCompile.performIncrementalCompilation(JavaCompile.java:165)
+	at org.gradle.api.tasks.compile.JavaCompile.compile(JavaCompile.java:150)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.doExecute(IncrementalTaskAction.java:45)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.execute(IncrementalTaskAction.java:26)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:244)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:30)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:27)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:48)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:229)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:212)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:195)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:162)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:67)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:37)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:40)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:29)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:75)
+	at org.gradle.internal.Either$Right.fold(Either.java:175)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:65)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:36)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:107)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:56)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:64)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:43)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:125)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:61)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:36)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:289)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:48)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:35)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:64)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:127)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.5/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 56s
+1 actionable task: 1 executed
