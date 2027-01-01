@@ -1,0 +1,233 @@
+diff --git a/build.gradle b/build.gradle
+index 8722cea..34b2028 100644
+--- a/build.gradle
++++ b/build.gradle
+@@ -1,5 +1,5 @@
+ plugins {
+-    id 'fabric-loom' version '1.8-SNAPSHOT'
++    id 'fabric-loom' version '1.10-SNAPSHOT'
+ 
+     id 'maven-publish'
+ 
+@@ -71,7 +71,7 @@ dependencies {
+         officialMojangMappings() {
+             setNameSyntheticMembers(false)
+         }
+-        parchment("org.parchmentmc.data:parchment-1.21:2024.07.28")
++        parchment("org.parchmentmc.data:parchment-1.21.4:2025.03.23")
+     }
+ 
+     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+@@ -93,15 +93,8 @@ dependencies {
+ 
+     modCompileOnly "${project.iris_path}"
+ 
+-    modCompileOnly("com.github.qouteall:GravityChanger:${gravity_changer_version}") {
+-        exclude(group: "net.fabricmc.fabric-api")
+-        transitive(false)
+-    }
+-
+-    modApi("com.github.iPortalTeam:DimLib:${dimlib_version}") {
+-        exclude(group: "net.fabricmc.fabric-api")
+-    }
+-    include("com.github.iPortalTeam:DimLib:${dimlib_version}")
++    modApi "dimlib:dimlib:${dimlib_version}"
++    include "dimlib:dimlib:${dimlib_version}"
+ 
+     // put these into inner mod to reduce duplicate MC jar
+ 
+diff --git a/gradle.properties b/gradle.properties
+index 27224af..84e26b0 100644
+--- a/gradle.properties
++++ b/gradle.properties
+@@ -9,13 +9,13 @@ mod_version=6.0.6
+ maven_group=qouteall
+ archives_base_name=immersive-portals
+ 
+-modmenu_version=12.0.0-beta.1
+-cloth_config_version=16.0.141
+-sodium_path=maven.modrinth:sodium:mc1.21.3-0.6.0-fabric
+-iris_path=maven.modrinth:iris:1.8.0+1.21.3-fabric
++modmenu_version=13.0.4
++cloth_config_version=17.0.144
++sodium_path=maven.modrinth:sodium:mc1.21.4-0.6.13-fabric
++iris_path=maven.modrinth:iris:1.8.8+1.21.4-fabric
+ gravity_changer_version=cd4e3377
+-dimlib_version=1.21.3-SNAPSHOT
+-enable_sodium=true
++dimlib_version=1.1.0+mc1.21.4
++enable_sodium=false
+ enable_iris=false
+ enable_pehkui=false
+ enable_gravity_changer=false
+@@ -23,12 +23,12 @@ enable_test_mod=false
+ enable_geckolib=false
+ 
+ # don't forget to update this if branch changes
+-git_branch=1.21.3
++git_branch=1.21.4
+ 
+-minecraft_version=1.21.3
+-yarn_mappings=1.21.3+build.2
+-loader_version=0.16.9
++minecraft_version=1.21.4
++yarn_mappings=1.21.4+build.8
++loader_version=0.16.14
+ 
+ # Fabric API
+-fabric_version=0.110.0+1.21.3
++fabric_version=0.119.4+1.21.4
+ 
+diff --git a/gradle/wrapper/gradle-wrapper.properties b/gradle/wrapper/gradle-wrapper.properties
+index 5c40527..7a04a2d 100644
+--- a/gradle/wrapper/gradle-wrapper.properties
++++ b/gradle/wrapper/gradle-wrapper.properties
+@@ -1,6 +1,6 @@
+ distributionBase=GRADLE_USER_HOME
+ distributionPath=wrapper/dists
+-distributionUrl=https\://services.gradle.org/distributions/gradle-8.10.2-bin.zip
++distributionUrl=https\://services.gradle.org/distributions/gradle-8.14.5-bin.zip
+ networkTimeout=10000
+ validateDistributionUrl=true
+ zipStoreBase=GRADLE_USER_HOME
+ zipStorePath=wrapper/dists
+diff --git a/src/main/java/qouteall/imm_ptl/core/compat/GravityChangerInterface.java b/src/main/java/qouteall/imm_ptl/core/compat/GravityChangerInterface.java
+index df9611c..fea2186 100644
+--- a/src/main/java/qouteall/imm_ptl/core/compat/GravityChangerInterface.java
++++ b/src/main/java/qouteall/imm_ptl/core/compat/GravityChangerInterface.java
+@@ -1,7 +1,5 @@
+ package qouteall.imm_ptl.core.compat;
+ 
+-import gravity_changer.api.GravityChangerAPI;
+-import gravity_changer.util.RotationUtil;
+ import net.fabricmc.api.EnvType;
+ import net.fabricmc.api.Environment;
+ import net.minecraft.client.Minecraft;
+@@ -86,84 +84,4 @@ public class GravityChangerInterface {
+         }
+     }
+     
+-    public static class OnGravityChangerPresent extends Invoker {
+-        @Override
+-        public boolean isGravityChangerPresent() {
+-            return true;
+-        }
+-        
+-        @Override
+-        public Vec3 getEyeOffset(Entity entity) {
+-            return GravityChangerAPI.getEyeOffset(entity);
+-        }
+-        
+-        @Override
+-        public Direction getGravityDirection(Entity entity) {
+-            return GravityChangerAPI.getGravityDirection(entity);
+-        }
+-        
+-        @Override
+-        public Direction getBaseGravityDirection(Entity entity) {
+-            return GravityChangerAPI.getBaseGravityDirection(entity);
+-        }
+-        
+-        @Override
+-        public void setBaseGravityDirectionServer(Entity entity, Direction direction) {
+-            GravityChangerAPI.setBaseGravityDirection(entity, direction);
+-        }
+-        
+-        @Override
+-        public void setClientPlayerGravityDirection(Player player, Direction direction) {
+-            setClientPlayerGravityDirectionClientOnly(player, direction);
+-        }
+-        
+-        @Environment(EnvType.CLIENT)
+-        private void setClientPlayerGravityDirectionClientOnly(
+-            Player player, Direction direction
+-        ) {
+-            Validate.isTrue(Minecraft.getInstance().isSameThread());
+-            
+-            GravityChangerAPI.instantlySetClientBaseGravityDirection(player, direction);
+-        }
+-        
+-        @Nullable
+-        @Override
+-        public DQuaternion getExtraCameraRotation(Direction gravityDirection) {
+-            if (gravityDirection == Direction.DOWN) {
+-                return null;
+-            }
+-            
+-            return DQuaternion.fromMcQuaternion(RotationUtil.getWorldRotationQuaternion(gravityDirection));
+-        }
+-        
+-        @Override
+-        public Vec3 getWorldVelocity(Entity entity) {
+-            return GravityChangerAPI.getWorldVelocity(entity);
+-        }
+-        
+-        @Override
+-        public void setWorldVelocity(Entity entity, Vec3 newVelocity) {
+-            GravityChangerAPI.setWorldVelocity(entity, newVelocity);
+-        }
+-        
+-        @Override
+-        public Vec3 transformPlayerToWorld(Direction gravity, Vec3 vec3d) {
+-            return RotationUtil.vecPlayerToWorld(vec3d, gravity);
+-        }
+-        
+-        @Override
+-        public Vec3 transformWorldToPlayer(Direction gravity, Vec3 vec3d) {
+-            return RotationUtil.vecWorldToPlayer(vec3d, gravity);
+-        }
+-        
+-        @Override
+-        public Direction transformDirPlayerToWorld(Direction gravity, Direction direction) {
+-            return RotationUtil.dirPlayerToWorld(direction, gravity);
+-        }
+-        
+-        @Override
+-        public Direction transformDirWorldToPlayer(Direction gravity, Direction direction) {
+-            return RotationUtil.dirWorldToPlayer(direction, gravity);
+-        }
+-    }
+ }
+diff --git a/src/main/java/qouteall/imm_ptl/core/platform_specific/IPModEntry.java b/src/main/java/qouteall/imm_ptl/core/platform_specific/IPModEntry.java
+index 29298c2..945a007 100644
+--- a/src/main/java/qouteall/imm_ptl/core/platform_specific/IPModEntry.java
++++ b/src/main/java/qouteall/imm_ptl/core/platform_specific/IPModEntry.java
+@@ -29,13 +29,7 @@ public class IPModEntry implements ModInitializer {
+             Helper.log("Dimensional Threading is not present");
+         }
+         
+-        if (FabricLoader.getInstance().isModLoaded("gravity_changer_q")) {
+-            GravityChangerInterface.invoker = new GravityChangerInterface.OnGravityChangerPresent();
+-            Helper.log("Gravity API is present");
+-        }
+-        else {
+-            Helper.log("Gravity API is not present");
+-        }
++        Helper.log("Gravity API is not present");
+         
+     }
+     
+diff --git a/src/main/resources/fabric.mod.json b/src/main/resources/fabric.mod.json
+index 2f59d9f..1a9c4be 100644
+--- a/src/main/resources/fabric.mod.json
++++ b/src/main/resources/fabric.mod.json
+@@ -46,7 +46,7 @@
+   "depends": {
+     "fabricloader": ">=0.7.4",
+     "fabric-api": ">=0.109.0",
+-    "minecraft": ["1.21", "1.21.1"],
++    "minecraft": ["1.21.4"],
+     "dimlib": "*"
+   },
+   "breaks": {
+@@ -56,9 +56,7 @@
+     "resolutioncontrol": "*",
+     "canvas": "*",
+     "cardboard": "*",
+-    "iris": ["<1.8.0", ">1.8.0"],
+-    "sodium": ["<0.6.0", ">0.6.0"],
+-    "gravity_api": "*",
++        "gravity_api": "*",
+     "vmp": "*"
+   },
+   "custom": {
